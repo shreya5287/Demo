@@ -1,0 +1,4 @@
+US-1:Student Registration
+-  Given: the student is on the registration page
+-  When: valid details are entered
+-  Then: the system should create a new student account
